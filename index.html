@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ✏️ EDIT 1: Your name (shows in the browser tab) -->
+<title>Your Name · Personal Webpage</title>
+<style>
+  /* 🎨 Want different colours? Change these two lines only. */
+  :root { --main: #12355b; --accent: #2a9d8f; }
+
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #1d2433; background: #f5f7fb; line-height: 1.6; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 22px; }
+  header { background: linear-gradient(135deg, var(--main), var(--accent)); color: #fff; padding: 56px 0; }
+  .hero { display: flex; gap: 32px; align-items: center; flex-wrap: wrap; }
+  .photo { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; border: 4px solid rgba(255,255,255,.8); background: #fff; color: var(--main); display: grid; place-items: center; font-size: 3rem; font-weight: 800; }
+  h1 { margin: 0; font-size: 2.6rem; line-height: 1.1; }
+  .tagline { margin: 8px 0 18px; font-size: 1.15rem; opacity: .92; }
+  .btn { display: inline-block; background: #fff; color: var(--main); font-weight: 700; padding: 9px 18px; border-radius: 999px; text-decoration: none; margin: 4px 6px 0 0; }
+  section { padding: 34px 0 8px; }
+  h2 { color: var(--main); font-size: 1.5rem; margin: 0 0 14px; border-bottom: 3px solid var(--accent); display: inline-block; padding-bottom: 4px; }
+  .card { background: #fff; border-radius: 14px; padding: 16px 20px; margin-bottom: 12px; box-shadow: 0 4px 14px rgba(18,53,91,.07); }
+  .card .when { float: right; color: #6a7790; font-size: .92rem; }
+  .card b { color: var(--main); }
+  .card ul { margin: 6px 0 0; padding-left: 20px; }
+  .tags span { display: inline-block; background: #e7f1f6; color: var(--main); font-weight: 600; padding: 6px 13px; border-radius: 999px; margin: 0 6px 8px 0; }
+  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .projects a { text-decoration: none; color: inherit; display: block; transition: transform .15s; }
+  .projects a:hover { transform: translateY(-3px); }
+  footer { text-align: center; color: #6a7790; padding: 36px 0; font-size: .92rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <!-- ✏️ EDIT 2: Your photo.
+         Easiest: keep this circle and change the letter to your first initial.
+         With a photo: upload it to this repo (Add file → Upload files), name it photo.jpg,
+         then replace the whole <div class="photo">…</div> line with:
+         <img class="photo" src="photo.jpg" alt="Photo of me"> -->
+    <div class="photo">Y</div>
+    <div>
+      <!-- ✏️ EDIT 3: Your name and a one-line headline -->
+      <h1>Your Name</h1>
+      <p class="tagline">Business Analytics student · Future data analyst</p>
+      <!-- ✏️ EDIT 4: Put your LinkedIn address between the quotation marks -->
+      <a class="btn" href="https://www.linkedin.com/">LinkedIn</a>
+      <a class="btn" href="#projects">My projects</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>About me</h2>
+    <!-- ✏️ EDIT 5: Two or three sentences about you -->
+    <p>I study business analytics and I enjoy turning messy data into clear answers. Outside class I like … . One day I would like to work as a … .</p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <!-- ✏️ EDIT 6: One card per job, internship or club role. Copy a whole card to add more; delete one you don't need. -->
+    <div class="card">
+      <span class="when">Summer 2026</span>
+      <b>Job title</b> · Company name
+      <ul>
+        <li>What you did, in one line</li>
+        <li>Another thing you did or achieved</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="when">2025 – now</span>
+      <b>Club role or part-time job</b> · Organization name
+      <ul>
+        <li>What you did, in one line</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <!-- ✏️ EDIT 7: Your degree, school and graduation year -->
+    <div class="card">
+      <span class="when">Expected 2027</span>
+      <b>B.S. Business Analytics</b> · University of Delaware
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <!-- ✏️ EDIT 8: One <span> per skill. Copy a line to add more. -->
+    <div class="tags">
+      <span>Excel</span>
+      <span>Python</span>
+      <span>Data visualization</span>
+      <span>Machine learning</span>
+      <span>Teamwork</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My projects</h2>
+    <!-- ✏️ EDIT 9: One card per project. Put the project's link between the quotation marks after href=
+         (for example a project page or notebook on GitHub). -->
+    <div class="projects">
+      <a class="card" href="#">
+        <b>Project title</b>
+        <p>One sentence: the business question and what you found.</p>
+      </a>
+      <a class="card" href="#">
+        <b>Another project</b>
+        <p>One sentence: the business question and what you found.</p>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <!-- ✏️ EDIT 10: Don't put your phone number or home address here: this page is public. -->
+    <p>The best way to reach me is on <a href="https://www.linkedin.com/">LinkedIn</a>.</p>
+  </section>
+
+</main>
+
+<!-- ✏️ EDIT 11: Your name -->
+<footer>© 2026 Your Name · Built with GitHub Pages</footer>
+
+</body>
+</html>
